@@ -293,12 +293,13 @@ pip install -r requirements.txt
 
 ## 📜 Citation
 ```bibtex
-@article{hu2025emobench,
-  title={EmoBench-M: Benchmarking Emotional Intelligence for Multimodal Large Language Models},
-  author={Hu, He and Zhou, Yucheng and You, Lianzhong and Xu, Hongbo and Wang, Qianning and Lian, Zheng and Yu, Fei Richard and Ma, Fei and Cui, Laizhong},
-  journal={arXiv preprint arXiv:2502.04424},
-  year={2025}
-  }
+@inproceedings{hu2026emobench,
+  title={Emobench-m: Benchmarking emotional intelligence for multimodal large language models},
+  author={Hu, He and You, Lianzhong and Xu, Hongbo and Wang, Qianning and Yu, Fei Richard and Ma, Fei and Cheng, Zebang and Lian, Zheng and Zhou, Yucheng and Cui, Laizhong},
+  booktitle={Proceedings of the 34th ACM International Conference on Multimedia},
+  pages={3190--3199},
+  year={2026}
+}
 ```
 🔥Please contact huhe@gml.ac.cn
  if you wish to contribute to the leaderboard or encounter any issues.
